@@ -135,7 +135,7 @@ namespace TrickSaber
             trick.Value = val;
             if (trick.State != TrickState.Inactive) return;
             if (_audioTimeSyncController.state ==
-                AudioTimeSyncController.State.Paused) return;
+                IAudioTimeSource.State.Paused) return;
             trick.StartTrick();
         }
 
